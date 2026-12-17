@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-labelledby="t d">
+  <title id="t">Digital Avatar — auditable MVP loop</title>
+  <desc id="d">Web console calls the FastAPI service, which runs policy and context assembly before and after a provider call. Results are audited and candidate memories need human confirmation before becoming long-term memory.</desc>
+  <defs>
+    <style>
+      text { font-family: 'DejaVu Sans', 'Noto Sans CJK SC', 'Segoe UI', sans-serif; }
+      .h1 { font-size: 30px; font-weight: 700; fill: #0F172A; }
+      .sub { font-size: 15px; fill: #475569; }
+      .t { font-size: 17px; font-weight: 700; }
+      .d { font-size: 12px; fill: #334155; }
+      .tag { font-size: 11px; font-weight: 700; fill: #475569; }
+      .note { font-size: 13px; fill: #475569; }
+    </style>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748B"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="540" fill="#FFFFFF"/>
+  <text x="48" y="52" class="h1">Digital Avatar — auditable MVP loop</text>
+  <text x="48" y="80" class="sub">Style, knowledge and working preferences — controllable, auditable and allowed to grow only with human confirmation.</text>
+
+  <!-- top row -->
+  <rect x="40" y="120" width="200" height="130" rx="14" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="60" y="160" class="t" fill="#1E40AF">Web Console</text>
+  <text x="60" y="186" class="d">Vue 3 + Vite</text>
+  <text x="60" y="204" class="d">login · Avatar · task · memory review</text>
+  <text x="60" y="228" class="tag">FRONTEND</text>
+
+  <path d="M 240 185 H 270" fill="none" stroke="#64748B" stroke-width="1.8" marker-end="url(#a)"/>
+
+  <rect x="270" y="120" width="220" height="130" rx="14" fill="#ECFDF5" stroke="#86EFAC" stroke-width="1.5"/>
+  <text x="290" y="160" class="t" fill="#047857">REST API</text>
+  <text x="290" y="186" class="d">FastAPI · Auth</text>
+  <text x="290" y="204" class="d">Avatar / Persona / Agent / Task</text>
+  <text x="290" y="228" class="tag">APPS/API</text>
+
+  <path d="M 490 185 H 520" fill="none" stroke="#64748B" stroke-width="1.8" marker-end="url(#a)"/>
+
+  <rect x="520" y="120" width="220" height="130" rx="14" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.5"/>
+  <text x="540" y="160" class="t" fill="#6D28D9">Policy + Context</text>
+  <text x="540" y="186" class="d">pre/post policy checks</text>
+  <text x="540" y="204" class="d">scope · persona · memories</text>
+  <text x="540" y="228" class="tag">SERVICE LAYER</text>
+
+  <path d="M 740 185 H 770" fill="none" stroke="#64748B" stroke-width="1.8" marker-end="url(#a)"/>
+
+  <rect x="770" y="120" width="200" height="130" rx="14" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.5"/>
+  <text x="790" y="160" class="t" fill="#C2410C">Provider</text>
+  <text x="790" y="186" class="d">mock (default) | Ollama</text>
+  <text x="790" y="204" class="d">qwen3.5:latest</text>
+  <text x="790" y="228" class="tag">ADAPTER</text>
+
+  <path d="M 970 185 H 1000" fill="none" stroke="#64748B" stroke-width="1.8" marker-end="url(#a)"/>
+
+  <rect x="1000" y="120" width="160" height="130" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="1020" y="160" class="t" fill="#334155">Task result</text>
+  <text x="1020" y="186" class="d">status</text>
+  <text x="1020" y="204" class="d">persisted</text>
+  <text x="1020" y="228" class="tag">CLOSED LOOP</text>
+
+  <!-- bottom row -->
+  <rect x="270" y="320" width="220" height="120" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="290" y="356" class="t" fill="#334155">Audit log</text>
+  <text x="290" y="382" class="d">every action, policy hit,</text>
+  <text x="290" y="400" class="d">state change is traceable</text>
+  <text x="290" y="424" class="tag">APPEND-ONLY</text>
+
+  <rect x="530" y="320" width="250" height="120" rx="14" fill="#ECFDF5" stroke="#86EFAC" stroke-width="1.5"/>
+  <text x="550" y="356" class="t" fill="#047857">Candidate memories</text>
+  <text x="550" y="382" class="d">honest proposals; human confirms</text>
+  <text x="550" y="400" class="d">or rejects — never auto-commit.</text>
+  <text x="550" y="424" class="tag">HUMAN GATE</text>
+
+  <path d="M 780 380 H 820" fill="none" stroke="#64748B" stroke-width="1.8" marker-end="url(#a)"/>
+
+  <rect x="820" y="320" width="340" height="120" rx="14" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="840" y="356" class="t" fill="#1E40AF">Long-term memory</text>
+  <text x="840" y="382" class="d">SQLite + vector store (sqlite-vec), scoped by user</text>
+  <text x="840" y="400" class="d">with audit trail and growth report</text>
+  <text x="840" y="424" class="tag">CONFIRMED ONLY</text>
+
+  <text x="48" y="500" class="note">MVP loop: login → create Avatar → generate Persona → create Agent → run Task → confirm/reject candidate memories → query Audit.</text>
+  <text x="48" y="524" class="note">Default Docker Compose uses mock provider for local demos and CI; switch to live Ollama explicitly.</text>
+</svg>
