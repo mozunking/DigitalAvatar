@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="t d">
+  <title id="t">MVP demo loop</title>
+  <desc id="d">Seven steps from login to confirmed memory: login, create avatar, generate persona, create agent, run task, confirm or reject memories, inspect audit and growth report.</desc>
+  <defs>
+    <style>
+      text { font-family: 'DejaVu Sans', 'Segoe UI', sans-serif; }
+      .h1 { font-size: 26px; font-weight: 700; fill: #0F172A; }
+      .sub { font-size: 14px; fill: #475569; }
+      .t { font-size: 16px; font-weight: 700; }
+      .d { font-size: 12px; fill: #334155; }
+      .num { font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+      .tag { font-size: 10.5px; font-weight: 700; fill: #475569; }
+    </style>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748B"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="400" fill="#FFFFFF"/>
+  <text x="40" y="50" class="h1">MVP demo loop — from login to confirmed memory</text>
+  <text x="40" y="78" class="sub">One auditable path, runnable with the mock provider (no API key needed).</text>
+
+  <rect x="32" y="120" width="130" height="170" rx="14" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+  <circle cx="58" cy="148" r="13" fill="#1D4ED8"/>
+  <text x="58" y="153" class="num" text-anchor="middle">1</text>
+  <text x="50" y="190" class="t" fill="#1D4ED8">Login</text>
+  <text x="50" y="214" class="d">demo / user</text>
+  <text x="50" y="232" class="d">JWT session</text>
+  <text x="50" y="268" class="tag">WEB + API</text>
+
+  <path d="M 162 205 H 180" fill="none" stroke="#64748B" stroke-width="1.8" marker-end="url(#a)"/>
+
+  <rect x="182" y="120" width="130" height="170" rx="14" fill="#ECFDF5" stroke="#86EFAC" stroke-width="1.5"/>
+  <circle cx="208" cy="148" r="13" fill="#047857"/>
+  <text x="208" y="153" class="num" text-anchor="middle">2</text>
+  <text x="200" y="190" class="t" fill="#047857">Create</text>
+  <text x="200" y="208" class="t" fill="#047857">Avatar</text>
+  <text x="200" y="232" class="d">name · scope</text>
+  <text x="200" y="268" class="tag">AVATAR</text>
+
+  <path d="M 312 205 H 330" fill="none" stroke="#64748B" stroke-width="1.8" marker-end="url(#a)"/>
+
+  <rect x="332" y="120" width="130" height="170" rx="14" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.5"/>
+  <circle cx="358" cy="148" r="13" fill="#6D28D9"/>
+  <text x="358" y="153" class="num" text-anchor="middle">3</text>
+  <text x="350" y="190" class="t" fill="#6D28D9">Persona</text>
+  <text x="350" y="214" class="d">import profile</text>
+  <text x="350" y="232" class="d">generate summary</text>
+  <text x="350" y="268" class="tag">PROFILE</text>
+
+  <path d="M 462 205 H 480" fill="none" stroke="#64748B" stroke-width="1.8" marker-end="url(#a)"/>
+
+  <rect x="482" y="120" width="130" height="170" rx="14" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.5"/>
+  <circle cx="508" cy="148" r="13" fill="#C2410C"/>
+  <text x="508" y="153" class="num" text-anchor="middle">4</text>
+  <text x="500" y="190" class="t" fill="#C2410C">Agent</text>
+  <text x="500" y="214" class="d">default agent</text>
+  <text x="500" y="232" class="d">bound to avatar</text>
+  <text x="500" y="268" class="tag">EXECUTOR</text>
+
+  <path d="M 612 205 H 630" fill="none" stroke="#64748B" stroke-width="1.8" marker-end="url(#a)"/>
+
+  <rect x="632" y="120" width="130" height="170" rx="14" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.5"/>
+  <circle cx="658" cy="148" r="13" fill="#0F766E"/>
+  <text x="658" y="153" class="num" text-anchor="middle">5</text>
+  <text x="650" y="190" class="t" fill="#0F766E">Run task</text>
+  <text x="650" y="214" class="d">policy → context</text>
+  <text x="650" y="232" class="d">→ provider</text>
+  <text x="650" y="268" class="tag">TASK LOOP</text>
+
+  <path d="M 762 205 H 780" fill="none" stroke="#64748B" stroke-width="1.8" marker-end="url(#a)"/>
+
+  <rect x="782" y="120" width="150" height="170" rx="14" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.5"/>
+  <circle cx="808" cy="148" r="13" fill="#B91C1C"/>
+  <text x="808" y="153" class="num" text-anchor="middle">6</text>
+  <text x="800" y="190" class="t" fill="#B91C1C">Confirm</text>
+  <text x="800" y="208" class="t" fill="#B91C1C">memories</text>
+  <text x="800" y="232" class="d">approve / reject</text>
+  <text x="800" y="250" class="d">never auto-commit</text>
+  <text x="800" y="274" class="tag">HUMAN GATE</text>
+
+  <path d="M 932 205 H 950" fill="none" stroke="#64748B" stroke-width="1.8" marker-end="url(#a)"/>
+
+  <rect x="952" y="120" width="210" height="170" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <circle cx="978" cy="148" r="13" fill="#475569"/>
+  <text x="978" y="153" class="num" text-anchor="middle">7</text>
+  <text x="970" y="190" class="t" fill="#334155">Audit + Growth</text>
+  <text x="970" y="214" class="d">hash-chained audit log</text>
+  <text x="970" y="232" class="d">what it learned &amp; why</text>
+  <text x="970" y="268" class="tag">TRACEABLE</text>
+
+  <text x="40" y="340" class="sub">Docker Compose defaults to PROVIDER_MODE=mock; set live Ollama explicitly to test a real model.</text>
+  <text x="40" y="366" class="sub">See docs/01-product/user-journeys.md for the full step-by-step acceptance path.</text>
+</svg>

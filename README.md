@@ -21,7 +21,7 @@
 ## 工作方式
 
 <p align="center">
-  <img src="assets/architecture.svg" alt="Digital Avatar 架构图" width="920">
+  <img src="assets/demo-flow.svg" alt="MVP 演示闭环：登录→创建 Avatar→生成 Persona→创建 Agent→执行任务→确认/拒绝候选记忆→审计与成长报告" width="920">
 </p>
 
 MVP 聚焦一条可验证的闭环：登录 → 创建 Avatar → 导入资料生成 Persona → 创建 Agent → 执行任务 → 候选记忆确认/拒绝 → 查询审计与成长报告。
